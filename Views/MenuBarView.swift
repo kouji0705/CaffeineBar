@@ -6,7 +6,11 @@ struct MenuBarView: View {
     @ObservedObject var loginItemManager: LoginItemManager
 
     var body: some View {
-        Label("CaffeineBar", systemImage: manager.isActive ? "cup.and.saucer.fill" : "cup.and.saucer")
+        Label {
+            Text("CaffeineBar")
+        } icon: {
+            Image(nsImage: MenuBarIcon.image(isActive: manager.isActive))
+        }
             .onAppear {
                 loginItemManager.refresh()
                 manager.menuDidAppear()
