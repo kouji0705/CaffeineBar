@@ -1,0 +1,12 @@
+---
+description: CaffeineBar の変更は main へ直接コミットせず、Pull Request 経由にする
+alwaysApply: true
+---
+
+# PR ベースの運用
+
+- `main` へ直接コミットしない
+- `main` へ直接 push しない
+- 変更は作業ブランチで行い、Pull Request を作る
+- ユーザーが明示した場合を除き、force push や履歴の書き換えはしない
+- リポジトリ初期化のための最初の `main` コミットだけは例外とする
