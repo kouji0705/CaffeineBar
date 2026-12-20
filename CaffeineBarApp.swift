@@ -19,7 +19,7 @@ struct CaffeineBarApp: App {
         MenuBarExtra {
             MenuBarView(manager: manager, loginItemManager: loginItemManager)
         } label: {
-            Image(systemName: manager.isActive ? "cup.and.saucer.fill" : "cup.and.saucer")
+            Image(nsImage: MenuBarIcon.image(isActive: manager.isActive))
                 .accessibilityLabel("CaffeineBar")
         }
         .menuBarExtraStyle(.menu)

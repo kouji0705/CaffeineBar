@@ -15,6 +15,7 @@
 		A10000000000000000000006 /* CaffeinateDuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* CaffeinateDuration.swift */; };
 		A10000000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* Assets.xcassets */; };
 		A10000000000000000000008 /* CaffeinateManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* CaffeinateManagerTests.swift */; };
+		A10000000000000000000009 /* MenuBarIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* MenuBarIcon.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -39,6 +40,7 @@
 		A20000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A2000000000000000000000A /* CaffeineBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CaffeineBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A2000000000000000000000B /* CaffeineBarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CaffeineBarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000C /* MenuBarIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarIcon.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -85,6 +87,7 @@
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000002 /* MenuBarView.swift */,
+				A2000000000000000000000C /* MenuBarIcon.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -218,6 +221,7 @@
 			files = (
 				A10000000000000000000001 /* CaffeineBarApp.swift in Sources */,
 				A10000000000000000000002 /* MenuBarView.swift in Sources */,
+				A10000000000000000000009 /* MenuBarIcon.swift in Sources */,
 				A10000000000000000000003 /* CaffeinateManager.swift in Sources */,
 				A10000000000000000000004 /* LoginItemManager.swift in Sources */,
 				A10000000000000000000005 /* CaffeinateState.swift in Sources */,
